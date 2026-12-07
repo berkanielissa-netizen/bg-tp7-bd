@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Console Tableau</title>
+    <!-- lien vers le css du dossier static (chap6) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="conteneur">
+        <!-- on affiche le json (data, lignes, points) passe par app.py (chap6) -->
+        <p id="json">{{ donnees }}</p>
+        <!-- le bouton retour retourne a la route "/" -->
+        <a class="btn btn-bleu" href="/">Retour</a>
+    </div>
+</body>
+</html>
